@@ -16,3 +16,8 @@ img[data-full-img] {
 dialog#lightbox::backdrop {
   background-color: rgb(139 90 45 / 0.5);
 }
+
+#lightbox img {
+  display: block;
+  max-width: 100%;
+}
