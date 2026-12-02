@@ -1,3 +1,14 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+  padding: 2rem;
+  border: 3px solid navy;
+  border-radius: 10px;
+  background-color: white;
+}
